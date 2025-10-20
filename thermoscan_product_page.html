@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThermoScan® 7+ Connect Ear Thermometer | Braun</title>
+    <!--
+      This single‑product template is designed to mirror the look and feel of
+      Braun’s A+ content pages.  It features a two‑column layout with
+      thumbnails and a large hero image on the left and marketing copy on
+      the right.  A small JavaScript snippet updates the hero image when a
+      thumbnail is clicked.  Placeholder images live in the
+      `thermoscan_assets/` folder—replace these with your own product and
+      lifestyle photography.  At the bottom is an A+ content section
+      containing a video placeholder and additional marketing bullets.
+
+      To publish this page you’ll need to upload both this file and the
+      `thermoscan_assets` folder to the root of your GitHub Pages
+      repository.  GitHub will then serve the page at
+      https://<your‑username>.github.io/<repository>/
+    -->
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f5f5f5;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #fff;
+      }
+      h1 {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+      .product {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+      }
+      .gallery {
+        flex: 1;
+        min-width: 300px;
+        display: flex;
+      }
+      .thumbnails {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-right: 10px;
+      }
+      .thumbnails img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        cursor: pointer;
+        border: 2px solid transparent;
+      }
+      .thumbnails img.active {
+        border-color: #007cba;
+      }
+      .main-image img {
+        width: 500px;
+        max-width: 100%;
+        height: auto;
+        border: 1px solid #e0e0e0;
+        background-color: #fafafa;
+      }
+      .details {
+        flex: 1;
+        min-width: 300px;
+      }
+      .details p {
+        margin-top: 0;
+      }
+      .details ul {
+        padding-left: 20px;
+      }
+      .details ul li {
+        margin-bottom: 0.5rem;
+      }
+      .details sup {
+        font-size: 0.75rem;
+        vertical-align: super;
+      }
+      .app-download {
+        margin-top: 1rem;
+      }
+      .store-buttons {
+        display: flex;
+        gap: 10px;
+        margin-top: 0.5rem;
+      }
+      .store-buttons img {
+        width: 150px;
+        height: auto;
+        border: 1px solid #ccc;
+        background-color: #fafafa;
+      }
+      .notes {
+        margin-top: 1rem;
+        font-size: 0.8rem;
+        color: #555;
+      }
+      .a-plus {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid #e0e0e0;
+      }
+      .a-plus h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+      }
+      .video-placeholder {
+        width: 100%;
+        height: 300px;
+        background-color: #ececec;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #777;
+        margin-bottom: 1rem;
+      }
+      @media (max-width: 768px) {
+        .product {
+          flex-direction: column;
+        }
+        .main-image img {
+          width: 100%;
+        }
+        .thumbnails {
+          flex-direction: row;
+          margin-right: 0;
+          margin-bottom: 10px;
+        }
+        .thumbnails img {
+          width: 60px;
+          height: 60px;
+        }
+      }
+    </style>
+</head>
+<body>
+  <div class="container">
+    <h1>ThermoScan® 7+ Connect Ear Thermometer</h1>
+    <div class="product">
+      <div class="gallery">
+        <div class="thumbnails">
+          <img src="thermoscan_assets/thumb1.png" alt="Lifestyle photo 1" onclick="showImage(this, 'thermoscan_assets/main_image.png')" class="active">
+          <img src="thermoscan_assets/thumb2.png" alt="Lifestyle photo 2" onclick="showImage(this, 'thermoscan_assets/main_image.png')">
+          <img src="thermoscan_assets/thumb3.png" alt="Lifestyle photo 3" onclick="showImage(this, 'thermoscan_assets/main_image.png')">
+          <img src="thermoscan_assets/thumb4.png" alt="Lifestyle photo 4" onclick="showImage(this, 'thermoscan_assets/main_image.png')">
+          <img src="thermoscan_assets/thumb5.png" alt="Lifestyle photo 5" onclick="showImage(this, 'thermoscan_assets/main_image.png')">
+        </div>
+        <div class="main-image">
+          <img id="hero-image" src="thermoscan_assets/main_image.png" alt="ThermoScan® 7+ Connect product">
+        </div>
+      </div>
+      <div class="details">
+        <p>The Braun ThermoScan® 7+ Connect ear thermometer offers accurate results in seconds and helps you easily stay in control of your family’s health with the Braun Family Care™ app.</p>
+        <ul>
+          <li><strong>#1 brand recommended by pediatricians</strong><sup>1</sup></li>
+          <li><strong>Clinically proven to be as accurate as rectal measurements in newborns</strong><sup>2,3</sup></li>
+          <li>The Braun Family Care app provides added features like fever tracking, treatment and medication reminders, a cold & flu map and home‑care advice</li>
+          <li>Age Smart® Technology makes results easy to interpret by adjusting colour coding based on age – green indicates no fever, yellow indicates a mild fever and red indicates a high fever</li>
+          <li>Night mode and nightlight allow for easy measurements in the dark</li>
+          <li>Pre‑warmed tip for comfortable, accurate readings; recall last reading; hygienic caps ejector; automatic off after 60 seconds</li>
+          <li>Temperature reading in 3 seconds; protective travel case included</li>
+        </ul>
+        <div class="app-download">
+          <p><strong>Download the Braun Family Care™ smartphone app*</strong></p>
+          <div class="store-buttons">
+            <a href="#"><img src="thermoscan_assets/google_play.png" alt="Get it on Google Play"></a>
+            <a href="#"><img src="thermoscan_assets/app_store.png" alt="Download on the App Store"></a>
+          </div>
+        </div>
+        <div class="notes">
+          <p>* App only available with ThermoScan® 7+ Connect purchase.</p>
+          <p><sup>1</sup> Based on a survey of pediatricians who recommend a brand of thermometers, Braun is the most recommended.</p>
+          <p><sup>2</sup> Clinically proven accuracy in newborns.</p>
+          <p><sup>3</sup> Comparisons based on ear and rectal measurements.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="a-plus">
+      <h2>Learn more about your ThermoScan® 7+ Connect</h2>
+      <div class="video-placeholder">
+        Video content goes here
+      </div>
+      <p>This section can include instructional videos, detailed usage guidelines or comparative charts. To embed a video from YouTube or another host, replace the placeholder div above with an <code>&lt;iframe&gt;</code> tag pointing to your video URL.  You can also expand this section with images, icons or tables to provide shoppers with additional reassurance and education.</p>
+    </div>
+  </div>
+
+  <script>
+    // Change the hero image when a thumbnail is clicked
+    function showImage(thumb, src) {
+      const hero = document.getElementById('hero-image');
+      hero.src = src;
+      // remove active class from all thumbnails
+      const thumbnails = document.querySelectorAll('.thumbnails img');
+      thumbnails.forEach(el => el.classList.remove('active'));
+      thumb.classList.add('active');
+    }
+  </script>
+</body>
+</html>
